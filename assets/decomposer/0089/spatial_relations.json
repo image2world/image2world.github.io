@@ -1,0 +1,646 @@
+{
+  "image_shape": {
+    "height": 1280,
+    "width": 854,
+    "area": 1093120
+  },
+  "num_instances": 8,
+  "instances": [
+    {
+      "id": 0,
+      "class": "moon",
+      "confidence": 0.9026273488998413,
+      "bbox": {
+        "x_min": 354,
+        "y_min": 184,
+        "x_max": 629,
+        "y_max": 464,
+        "width": 275,
+        "height": 280
+      },
+      "center": {
+        "x": 491,
+        "y": 324
+      },
+      "area": 51507,
+      "area_percentage": 4.71,
+      "occlusion": {
+        "occluded_by": [
+          1
+        ],
+        "occluded_by_names": [
+          "crow"
+        ],
+        "occludes": [],
+        "occludes_names": [],
+        "is_occluded": true,
+        "is_occluding": false
+      },
+      "depth": {
+        "closer_than": [
+          3
+        ],
+        "closer_than_names": [
+          "candle"
+        ],
+        "equal_depth": [],
+        "equal_depth_names": [],
+        "farther_than": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "farther_than_names": [
+          "crow",
+          "jar",
+          "pumpkin",
+          "candle",
+          "pumpkin",
+          "pumpkin"
+        ]
+      },
+      "has_amodal_completion": true
+    },
+    {
+      "id": 1,
+      "class": "crow",
+      "confidence": 0.8911916613578796,
+      "bbox": {
+        "x_min": 41,
+        "y_min": 319,
+        "x_max": 502,
+        "y_max": 776,
+        "width": 461,
+        "height": 457
+      },
+      "center": {
+        "x": 271,
+        "y": 547
+      },
+      "area": 80984,
+      "area_percentage": 7.41,
+      "occlusion": {
+        "occluded_by": [],
+        "occluded_by_names": [],
+        "occludes": [
+          0,
+          4
+        ],
+        "occludes_names": [
+          "moon",
+          "pumpkin"
+        ],
+        "is_occluded": false,
+        "is_occluding": true
+      },
+      "depth": {
+        "closer_than": [
+          0,
+          3,
+          7
+        ],
+        "closer_than_names": [
+          "moon",
+          "candle",
+          "pumpkin"
+        ],
+        "equal_depth": [],
+        "equal_depth_names": [],
+        "farther_than": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "farther_than_names": [
+          "jar",
+          "pumpkin",
+          "candle",
+          "pumpkin"
+        ]
+      },
+      "has_amodal_completion": false
+    },
+    {
+      "id": 2,
+      "class": "jar",
+      "confidence": 0.8599610328674316,
+      "bbox": {
+        "x_min": 49,
+        "y_min": 853,
+        "x_max": 174,
+        "y_max": 1045,
+        "width": 125,
+        "height": 192
+      },
+      "center": {
+        "x": 111,
+        "y": 949
+      },
+      "area": 20986,
+      "area_percentage": 1.92,
+      "occlusion": {
+        "occluded_by": [],
+        "occluded_by_names": [],
+        "occludes": [
+          4
+        ],
+        "occludes_names": [
+          "pumpkin"
+        ],
+        "is_occluded": false,
+        "is_occluding": true
+      },
+      "depth": {
+        "closer_than": [
+          0,
+          1,
+          3,
+          4,
+          7
+        ],
+        "closer_than_names": [
+          "moon",
+          "crow",
+          "candle",
+          "pumpkin",
+          "pumpkin"
+        ],
+        "equal_depth": [],
+        "equal_depth_names": [],
+        "farther_than": [
+          5,
+          6
+        ],
+        "farther_than_names": [
+          "candle",
+          "pumpkin"
+        ]
+      },
+      "has_amodal_completion": false
+    },
+    {
+      "id": 3,
+      "class": "candle",
+      "confidence": 0.8021270632743835,
+      "bbox": {
+        "x_min": 702,
+        "y_min": 636,
+        "x_max": 749,
+        "y_max": 805,
+        "width": 47,
+        "height": 169
+      },
+      "center": {
+        "x": 725,
+        "y": 720
+      },
+      "area": 5886,
+      "area_percentage": 0.54,
+      "occlusion": {
+        "occluded_by": [],
+        "occluded_by_names": [],
+        "occludes": [],
+        "occludes_names": [],
+        "is_occluded": false,
+        "is_occluding": false
+      },
+      "depth": {
+        "closer_than": [],
+        "closer_than_names": [],
+        "equal_depth": [],
+        "equal_depth_names": [],
+        "farther_than": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "farther_than_names": [
+          "moon",
+          "crow",
+          "jar",
+          "pumpkin",
+          "candle",
+          "pumpkin",
+          "pumpkin"
+        ]
+      },
+      "has_amodal_completion": false
+    },
+    {
+      "id": 4,
+      "class": "pumpkin",
+      "confidence": 0.7586802840232849,
+      "bbox": {
+        "x_min": 159,
+        "y_min": 595,
+        "x_max": 600,
+        "y_max": 1027,
+        "width": 441,
+        "height": 432
+      },
+      "center": {
+        "x": 379,
+        "y": 811
+      },
+      "area": 126900,
+      "area_percentage": 11.61,
+      "occlusion": {
+        "occluded_by": [
+          1,
+          2,
+          6
+        ],
+        "occluded_by_names": [
+          "crow",
+          "jar",
+          "pumpkin"
+        ],
+        "occludes": [
+          7
+        ],
+        "occludes_names": [
+          "pumpkin"
+        ],
+        "is_occluded": true,
+        "is_occluding": true
+      },
+      "depth": {
+        "closer_than": [
+          0,
+          1,
+          3,
+          7
+        ],
+        "closer_than_names": [
+          "moon",
+          "crow",
+          "candle",
+          "pumpkin"
+        ],
+        "equal_depth": [],
+        "equal_depth_names": [],
+        "farther_than": [
+          2,
+          5,
+          6
+        ],
+        "farther_than_names": [
+          "jar",
+          "candle",
+          "pumpkin"
+        ]
+      },
+      "has_amodal_completion": true
+    },
+    {
+      "id": 5,
+      "class": "candle",
+      "confidence": 0.7149546146392822,
+      "bbox": {
+        "x_min": 649,
+        "y_min": 874,
+        "x_max": 707,
+        "y_max": 1036,
+        "width": 58,
+        "height": 162
+      },
+      "center": {
+        "x": 678,
+        "y": 955
+      },
+      "area": 6241,
+      "area_percentage": 0.57,
+      "occlusion": {
+        "occluded_by": [],
+        "occluded_by_names": [],
+        "occludes": [
+          7
+        ],
+        "occludes_names": [
+          "pumpkin"
+        ],
+        "is_occluded": false,
+        "is_occluding": true
+      },
+      "depth": {
+        "closer_than": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "closer_than_names": [
+          "moon",
+          "crow",
+          "jar",
+          "candle",
+          "pumpkin",
+          "pumpkin"
+        ],
+        "equal_depth": [],
+        "equal_depth_names": [],
+        "farther_than": [
+          6
+        ],
+        "farther_than_names": [
+          "pumpkin"
+        ]
+      },
+      "has_amodal_completion": false
+    },
+    {
+      "id": 6,
+      "class": "pumpkin",
+      "confidence": 0.5691649317741394,
+      "bbox": {
+        "x_min": 165,
+        "y_min": 940,
+        "x_max": 286,
+        "y_max": 1078,
+        "width": 121,
+        "height": 138
+      },
+      "center": {
+        "x": 225,
+        "y": 1009
+      },
+      "area": 10484,
+      "area_percentage": 0.96,
+      "occlusion": {
+        "occluded_by": [],
+        "occluded_by_names": [],
+        "occludes": [
+          4
+        ],
+        "occludes_names": [
+          "pumpkin"
+        ],
+        "is_occluded": false,
+        "is_occluding": true
+      },
+      "depth": {
+        "closer_than": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "closer_than_names": [
+          "moon",
+          "crow",
+          "jar",
+          "candle",
+          "pumpkin",
+          "candle",
+          "pumpkin"
+        ],
+        "equal_depth": [],
+        "equal_depth_names": [],
+        "farther_than": [],
+        "farther_than_names": []
+      },
+      "has_amodal_completion": false
+    },
+    {
+      "id": 7,
+      "class": "pumpkin",
+      "confidence": 0.4029175639152527,
+      "bbox": {
+        "x_min": 598,
+        "y_min": 797,
+        "x_max": 709,
+        "y_max": 960,
+        "width": 111,
+        "height": 163
+      },
+      "center": {
+        "x": 653,
+        "y": 878
+      },
+      "area": 9266,
+      "area_percentage": 0.85,
+      "occlusion": {
+        "occluded_by": [
+          4,
+          5
+        ],
+        "occluded_by_names": [
+          "pumpkin",
+          "candle"
+        ],
+        "occludes": [],
+        "occludes_names": [],
+        "is_occluded": true,
+        "is_occluding": false
+      },
+      "depth": {
+        "closer_than": [
+          0,
+          3
+        ],
+        "closer_than_names": [
+          "moon",
+          "candle"
+        ],
+        "equal_depth": [],
+        "equal_depth_names": [],
+        "farther_than": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "farther_than_names": [
+          "crow",
+          "jar",
+          "pumpkin",
+          "candle",
+          "pumpkin"
+        ]
+      },
+      "has_amodal_completion": false
+    }
+  ],
+  "matrices": {
+    "occlusion_order": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "depth_order": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "image_filename": "/root/autodl-tmp/data/benchmarks/i2w_bench/original/0089.jpg",
+  "image_basename": "0089"
+}
